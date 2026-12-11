@@ -57,7 +57,7 @@ Facturas guardadas: 2
 ```
 
 ## Verificacion Rapida de los 4 TODO
-- [x] **TODO 1 (`CalculadoraFactura.java`):** Calcula descuento usando `PoliticaDescuento`, aplica IVA 15% y retorna el total.
-- [x] **TODO 2 (`FormateadorFactura.java`):** Usa `Locale.US` y devuelve la linea de resumen exacta.
-- [x] **TODO 3 (`RepositorioFactura.java`):** Almacena facturas no nulas y retorna la cantidad exacta.
-- [x] **TODO 4 (`DescuentoFrecuente.java`):** Extiende el sistema al 15% sin modificar `CalculadoraFactura`.
+- [ ] **TODO 1 (`CalculadoraFactura.java`):** Calcula descuento usando `PoliticaDescuento`, aplica IVA 15% y retorna el total.
+- [ ] **TODO 2 (`FormateadorFactura.java`):** Usa `Locale.US` y devuelve la linea de resumen exacta.
+- [ ] **TODO 3 (`RepositorioFactura.java`):** Almacena facturas no nulas y retorna la cantidad exacta.
+- [ ] **TODO 4 (`DescuentoFrecuente.java`):** Extiende el sistema al 15% sin modificar `CalculadoraFactura`.
